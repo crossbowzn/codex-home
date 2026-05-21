@@ -1,0 +1,29 @@
+# Secrets and auth
+.env
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+
+# Runtime state
+tmp/
+cache/
+logs/
+*.log
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Python / Node
+__pycache__/
+*.pyc
+node_modules/
+
+# macOS
+.DS_Store
+
+# Preview and generated artifacts
+preview/
+dist/
+build/
