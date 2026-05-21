@@ -1,8 +1,8 @@
 # Codex Home
 
-Personal sync repo for Codex skills, knowledge, prompts, and lightweight helper scripts.
+Long-term sync repo for Codex skills, knowledge, prompts, and lightweight helper scripts.
 
-This repo is meant to version the **portable layer** of your Codex setup across multiple machines.
+This repo versions the **portable layer** of your Codex setup across multiple machines.
 It is not a full backup of `~/.codex` or `~/.agents`.
 
 ## What Belongs Here
@@ -22,13 +22,25 @@ It is not a full backup of `~/.codex` or `~/.agents`.
 
 ## Layout
 
+This repo is organized by long-term purpose, not by date:
+
 ```text
 codex-home/
-  skills/
-  knowledge/
-  scripts/
-  config/
+  skills/       # reusable Codex skills
+  knowledge/    # durable notes mirrored into the repo
+  topics/       # topic entrypoints and topic-specific maps
+  index/        # repo-level navigation
+  scripts/      # bootstrap and sync helpers
+  config/       # non-secret config templates
+  workspaces/   # optional active project folders
+  archive/      # optional inactive material kept for reference
 ```
+
+## Start Here
+
+- `index/repos.md`
+- `index/topics.md`
+- `index/skills.md`
 
 ## Current Contents
 
@@ -73,3 +85,4 @@ That means the repo can serve as the canonical source for your reusable Codex sk
 
 - If you later want full dotfiles-style management, this repo can be migrated into `chezmoi`, `stow`, or another sync tool.
 - Keep this repo private if your knowledge files contain sensitive trading notes or internal workflows.
+- Prefer topic-based organization for durable assets and `workspaces/` for active task execution.
