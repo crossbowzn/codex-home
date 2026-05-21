@@ -33,8 +33,10 @@ codex-home/
 ## Current Contents
 
 - `skills/stocks-intelligence-mcp/`
+- `skills/karpathy-guidelines/`
 - `skills/lark-*` custom skills and workflow skills
 - `knowledge/stock-intelligence/`
+- `knowledge/karpathy-guidelines/`
 
 ## Install on a Machine
 
@@ -55,6 +57,7 @@ It does not overwrite your whole Codex home. It only links the skills stored in 
 This repo currently mirrors the custom skills found under `~/.agents/skills/`, including:
 
 - `stocks-intelligence-mcp`
+- `karpathy-guidelines`
 - `lark-*` skills
 
 That means the repo can serve as the canonical source for your reusable Codex skills across machines.
