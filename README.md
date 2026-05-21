@@ -33,6 +33,7 @@ codex-home/
 ## Current Contents
 
 - `skills/stocks-intelligence-mcp/`
+- `skills/lark-*` custom skills and workflow skills
 - `knowledge/stock-intelligence/`
 
 ## Install on a Machine
@@ -48,6 +49,15 @@ This creates symlinks from the repo into:
 - `~/.agents/skills`
 
 It does not overwrite your whole Codex home. It only links the skills stored in this repo.
+
+## External Skills
+
+This repo currently mirrors the custom skills found under `~/.agents/skills/`, including:
+
+- `stocks-intelligence-mcp`
+- `lark-*` skills
+
+That means the repo can serve as the canonical source for your reusable Codex skills across machines.
 
 ## Update Workflow
 
